@@ -8,7 +8,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&size=19&duration=3400&pause=1000&color=2F81F7&center=true&vCenter=true&width=730&lines=Medical%20Image%20AI;Comparative%20CNN%20Backbones)](https://git.io/typing-svg)
 
-[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/) · [Portfolio](https://mohan-v-s-aiml-portfolio.lovable.app/)
+[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/)
 
 </div>
 
@@ -42,4 +42,4 @@ This baseline work informed the later [CNN + RL adaptive learning-rate research]
 ## Author and attribution
 **Mohan V S** · B.Tech Artificial Intelligence & Robotics (2023–2027), Dayananda Sagar University.
 
-[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/) · [Portfolio](https://mohan-v-s-aiml-portfolio.lovable.app/)
+[GitHub](https://github.com/Mohan404040) · [LinkedIn](https://www.linkedin.com/in/mohan077/)
